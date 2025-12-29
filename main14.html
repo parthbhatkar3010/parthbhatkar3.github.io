@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FORM</title>
+
+    <style>
+        table, th, td {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+    </style>
+
+    <script>
+        function submitForm() {
+            alert("Form submitted successfully!");
+            return false; // page redirect rokta hai
+        }
+    </script>
+</head>
+
+<body bgcolor="white">
+
+<center><h1>Contact Us</h1></center>
+
+<form onsubmit="return submitForm()">
+    <table border="5" cellspacing="2" align="center" width="30%">
+        
+        <tr>
+            <td><label for="sname">NAME</label></td>
+            <td>
+                <input type="text" name="sname" placeholder="Enter the name" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="email">E-MAIL</label></td>
+            <td>
+                <input type="email" name="email" placeholder="abc@gmail.com" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="message">Message</label></td>
+            <td>
+                <textarea name="message" rows="4" cols="30" placeholder="Enter your message" required></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit">
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>
